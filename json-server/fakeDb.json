@@ -20,6 +20,11 @@
       "name": "Product 4",
       "price": 12.99,
       "id": 4
+    },
+    {
+      "name": "Produit enduit",
+      "price": 13.99,
+      "id": 5
     }
   ]
 }

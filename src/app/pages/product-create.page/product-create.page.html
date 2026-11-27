@@ -1,0 +1,23 @@
+<form action="post">
+  <fieldset>
+    <label for="name-id">Name</label>
+    <input
+      type="text"
+      name="name"
+      id="name-id"
+      placeholder="Product Name"
+      [(ngModel)]="form.name"
+    />
+  </fieldset>
+  <fieldset>
+    <label for="price-id">Price</label>
+    <input
+      type="number"
+      name="price"
+      id="price-id"
+      placeholder="Product Price"
+      [(ngModel)]="form.price"
+    />
+  </fieldset>
+  <button type="submit" (click)="submit()">Create Product</button>
+</form>
